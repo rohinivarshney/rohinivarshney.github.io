@@ -1,62 +1,45 @@
-# rohinivarshney.github.io
+# Rohini Varshney — Professional Portfolio
 
-Personal portfolio website for **Rohini Varshney** — Talent Acquisition Specialist, HR Professional, and Recruitment Strategist.
+Portfolio for **Rohini Varshney**, Talent Acquisition Specialist and Founder of Rohini Recruits.
 
-## Tech Stack
+## Resume-aligned profile
+- 6+ years of talent acquisition and recruitment experience
+- End-to-end IT and Non-IT recruitment
+- Domestic and US/UK staffing support
+- Contract, permanent, lateral, and bulk hiring
+- Strategic sourcing, executive search, HR screening, interview coordination, and offer closure
+- Stakeholder management, hiring funnel reporting, TAT tracking, and candidate experience
 
-- [React 18](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
-- [Vite](https://vitejs.dev/) — build tool & dev server
-- [Tailwind CSS](https://tailwindcss.com/) — utility-first styling
-- [shadcn/ui](https://ui.shadcn.com/) — accessible component library built on Radix UI
-- [React Router v6](https://reactrouter.com/) — client-side routing
-- [TanStack Query](https://tanstack.com/query) — data fetching & caching
-- [Vitest](https://vitest.dev/) — unit testing
+## Experience
+| Organization | Role | Dates |
+|---|---|---|
+| Rohini Recruits | Founder | Jul 2026 – Present |
+| Tech Mahindra | Talent Acquisition Specialist | May 2023 – Sep 2026 |
+| Razorpay | Recruitment Specialist | Jan 2020 – May 2023 |
+| Dinzy Food | Human Resources Business Partner | May 2019 – Dec 2019 |
 
-## Getting Started
+## Education
+- Strategic Talent Management, Stanford Continuing Studies (Jan 2026 – Apr 2026)
+- MBA, Human Resource Management, IGNOU (Aug 2019 – Jun 2021)
+- BCA, Teerthanker Mahaveer University (2016 – 2019)
 
-**Prerequisites:** Node.js 18+
+## Technology
+React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui, React Router, Vitest.
 
+## Local development
 ```bash
-# Install dependencies
-npm install
-
-# Start dev server (http://localhost:8080)
+npm ci
 npm run dev
-
-# Build for production
-npm run build
-
-# Preview production build
-npm run preview
-
-# Run tests
+npm run lint
 npm test
+npm run build
 ```
-
-## Project Structure
-
-```
-src/
-├── components/       # Reusable UI components (navbar, theme toggle, etc.)
-│   └── ui/           # shadcn/ui primitives
-├── pages/            # Route-level pages (Index, Admin, NotFound)
-├── lib/
-│   ├── content.ts    # Site content data & localStorage persistence
-│   └── utils.ts      # Utility helpers
-├── hooks/            # Custom React hooks
-└── assets/           # Static assets (images)
-```
-
-## Admin Panel
-
-The site includes a local-only admin panel at `/admin` for editing site content. Changes are persisted to `localStorage` and require no backend.
-
-> This is not a real authentication system — it is intended for personal local use only.
 
 ## Deployment
+GitHub Actions builds the Vite app and deploys the `dist` directory to GitHub Pages. Configure repository **Settings → Pages → Build and deployment → GitHub Actions**.
 
-The site is deployed via [GitHub Pages](https://pages.github.com/) at [rohinivarshney.github.io](https://rohinivarshney.github.io).
+## Resume
+The downloadable resume is stored at `public/Rohini_Varshney.pdf` and served from `/Rohini_Varshney.pdf`.
 
-## License
-
-[MIT](./LICENSE)
+## Contact
+rohini.varshney01@gmail.com · [LinkedIn](https://linkedin.com/in/rohini-varshney)
