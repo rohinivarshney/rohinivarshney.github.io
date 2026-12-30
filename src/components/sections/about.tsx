@@ -13,7 +13,6 @@ export const About = () => {
           </h2>
           <p className="mt-6 text-lg text-muted-foreground leading-relaxed">{about.intro}</p>
         </div>
-
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-20">
           {about.expertise.map((e, i) => (
             <div key={e.title + i} className="glass rounded-3xl p-6 transition-smooth hover:-translate-y-1 hover:shadow-elegant group">
@@ -25,22 +24,15 @@ export const About = () => {
             </div>
           ))}
         </div>
-
         <div className="grid md:grid-cols-2 gap-6">
           {about.skillGroups.map((g) => (
             <div key={g.title} className="glass-strong rounded-3xl p-6 sm:p-8">
               <h3 className="font-display text-2xl mb-6">{g.title}</h3>
-              <div className="space-y-5">
-                {g.skills.map((s) => (
-                  <div key={s.name}>
-                    <div className="flex justify-between text-sm mb-2">
-                      <span className="font-medium">{s.name}</span>
-                      <span className="text-muted-foreground">{s.level}%</span>
-                    </div>
-                    <div className="h-2 rounded-full bg-secondary overflow-hidden">
-                      <div className="h-full bg-gradient-primary rounded-full transition-all duration-1000" style={{ width: `${s.level}%` }} />
-                    </div>
-                  </div>
+              <div className="flex flex-wrap gap-2">
+                {g.skills.map((skill) => (
+                  <span key={skill.name} className="rounded-full border border-border/70 bg-secondary/60 px-3 py-2 text-sm text-foreground">
+                    {skill.name}
+                  </span>
                 ))}
               </div>
             </div>
